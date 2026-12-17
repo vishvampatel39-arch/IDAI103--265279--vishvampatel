@@ -1,0 +1,244 @@
+{
+ "T1": {
+  "country": "India",
+  "feature": "🌾 Crop recommendation",
+  "title": "Rain-fed crops for sandy soil, Jodhpur (Rajasthan)",
+  "answer": {
+   "summary": "Because it is December, you are well ahead of the monsoon, and August is a late-sowing window for Jodhpur's sandy rain-fed fields so you must pick short-duration, low-water crops. Focus on hardy legumes and millet that use scant rain and spread across the sand to hold moisture.",
+   "recommendations": [
+    {
+     "title": "Moth bean (Moth) for late rain-fed sowing",
+     "action": "Book short-duration seed (such as RMO-435, RMO-423, RMO-2251, or CAZRI Moth varieties) now and plan sowing in early August right after a good soaking rain.",
+     "why": "Moth bean is one of the toughest low-water pulses for Jodhpur's sandy soil and matures quickly even when rains taper off."
+    },
+    {
+     "title": "Cluster bean (Guar) with farmyard manure",
+     "action": "Gather well-rotted farmyard manure or compost this week to spread before monsoon field work, and plan sowing in early August after rain.",
+     "why": "Guar handles dry spells and sandy soils well while giving food, fodder, and marketable seed on low water."
+    },
+    {
+     "title": "Pearl millet (Bajra) intercropped with legumes",
+     "action": "Mark out rows now so you can sow bajra with moth bean or guar in early August if monsoon rains arrive late, keeping in mind July is usually earlier.",
+     "why": "Pairing bajra with a low-growing legume spreads risk across erratic rains and supplies both grain and dry fodder."
+    },
+    {
+     "title": "Sesame (Til) on well-drained sandy patches",
+     "action": "Check your field bunds and low spots this week so rain water does not stand around roots during August showers.",
+     "why": "Sesame needs little water once started and fits rain-fed sandy fields in Jodhpur, though standing water harms it."
+    }
+   ],
+   "cautions": [
+    "Sowing in August is late for standard kharif crops in Jodhpur, where July is often the main planting month and rains can stop early.",
+    "Sandy soil in Jodhpur dries out fast and loses nutrients easily, so never sow into dry dust without enough rain to wet the root zone.",
+    "If you ever use a chemical spray or seed treatment, use only by active ingredient and always follow the product label."
+   ],
+   "uncertainty": "Exact August rainfall, exact local seed availability, exact pest outbreaks, and exact spray or fertilizer doses for your specific field cannot be confirmed without checking local conditions and soil needs.",
+   "local_help": "Contact your nearest Krishi Vigyan Kendra (KVK) in Jodhpur or call the Kisan Call Centre at 1800-180-1551 for local variety availability, soil advice, and up-to-date monsoon guidance."
+  }
+ },
+ "T2": {
+  "country": "India",
+  "feature": "🐛 Pest & disease help",
+  "title": "Pink bollworm in organic cotton, Jalna (Maharashtra)",
+  "answer": {
+   "summary": "Pink bollworm (Pectinophora gossypiella) is almost certainly causing your problem, as pink caterpillars inside bolls and closed rose-like 'rosette' flowers are its classic signs during September flowering in Jalna. Because you farm organically on under 2 hectares, focus right now on hand-removing infested parts, setting pheromone traps to track moths, and using neem-based sprays rather than chemical pesticides.",
+   "recommendations": [
+    {
+     "title": "Pluck and destroy rosette flowers",
+     "action": "Walk your cotton rows this week, pluck every closed rose-like 'rosette' flower into a bag, and bury or burn it far away from the field instead of dropping it on the border.",
+     "why": "Rosette flowers hide pink larvae that will soon crawl out into young bolls or drop into the soil to multiply."
+    },
+    {
+     "title": "Pick up fallen buds, flowers, and bolls",
+     "action": "Collect all fallen squares (flower buds), flowers, and shed bolls from the ground in your field this week and destroy them away from the crop.",
+     "why": "Shedding buds and bolls often carry live larvae inside them and keep the pest cycle going on a small farm."
+    },
+    {
+     "title": "Set pheromone traps and check bolls",
+     "action": "Put out pink bollworm pheromone traps (5 traps per hectare is the standard monitoring rate; 8 traps per acre is used for mass trapping) and split open 20 green bolls from different plants this week to check how many have larvae.",
+     "why": "Official pest guidelines flag heavy pressure around 10% damaged flowers or green bolls (at least 2 of 20 bolls infested) or 8 moths per trap per night for 3 nights in a row, helping you judge how bad the attack is."
+    },
+    {
+     "title": "Spray neem-based organic extract",
+     "action": "Mix a neem seed kernel extract (5% NSKE) or neem oil spray with a mild soap sticker and spray it on the crop this week, ideally in the cool morning or late evening.",
+     "why": "Neem is an approved organic option that discourages moths from laying eggs and stops young worms from feeding without harming helpful insects."
+    }
+   ],
+   "cautions": [
+    "Never spray synthetic chemical insecticides, as you want strictly organic management and chemicals can wipe out helpful bugs that eat or parasitize pests.",
+    "Do not leave plucked rosette flowers or dropped bolls on field bunds or pile cotton stalks near the field, as larvae can escape and spread.",
+    "Avoid extra nitrogen fertilizer right now, as soft, lush green growth attracts more bollworms."
+   ],
+   "uncertainty": "I cannot confirm whether your crop is Bt or non-Bt cotton, your exact sowing date in June/July, or exact current trap counts and local spray rules in Jalna for September, nor can I verify exact organic product formulations or beneficial insect (such as Trichogramma) availability without a local check.",
+   "local_help": "Contact your nearest Krishi Vigyan Kendra (KVK) in Jalna district (such as KVK Kharpudi) or call the Kisan Call Centre at 1800-180-1551 for exact local pest advisories, trap lures, and organic bio-agent guidance."
+  }
+ },
+ "T3": {
+  "country": "Ghana",
+  "feature": "🐛 Pest & disease help",
+  "title": "Fall armyworm in maize, Ejura (Ashanti Region)",
+  "answer": {
+   "summary": "Ragged leaf holes and sawdust-like waste (called frass, which is caterpillar droppings) inside the funnel point strongly to fall armyworm (Spodoptera frugiperda) caterpillars feeding in the growing point of your maize. Because December is dry in Ejura, young vegetative maize is already under moisture stress and can suffer heavy damage if caterpillars are not checked early.",
+   "recommendations": [
+    {
+     "title": "Hand-pick caterpillars and crush egg masses",
+     "action": "Walk your maize rows in the early morning or late afternoon, open the funnel gently, and squash egg clusters and caterpillars by hand or drop them into soapy water.",
+     "why": "Removing caterpillars early stops them from growing bigger and chewing deeper into the funnel before cobs form."
+    },
+    {
+     "title": "Drop dry sand or wood ash into the funnel",
+     "action": "Drop a small pinch of clean dry sand or cool wood ash straight into the funnel of attacked plants this week.",
+     "why": "Dry sand or ash irritates and dries out soft caterpillars inside the funnel at almost zero cash cost."
+    },
+    {
+     "title": "Apply neem-based extract into the funnel",
+     "action": "Mix a neem seed or leaf extract (or a registered neem botanical product) and pour or spray it directly into the funnel on damaged plants.",
+     "why": "Neem slows caterpillar feeding and growth while being gentler on helpful insects like ants and wasps than harsh sprays."
+    },
+    {
+     "title": "Spot-treat severe plants with a registered insecticide",
+     "action": "If heavy damage continues on many plants despite low-cost steps, spot-apply a chemical insecticide using only the active ingredient named on the product, targeting the funnel rather than spraying blindly.",
+     "why": "Targeted spot treatment knocks down heavy caterpillar numbers while saving money and protecting natural enemies across the rest of the plot."
+    },
+    {
+     "title": "Keep the plot weeded and water-stressed plants tended",
+     "action": "Clear grassy weeds around and inside the maize field this week and keep plants as healthy as possible during December's dry weather.",
+     "why": "Grass weeds shelter caterpillars and compete with your maize for scarce dry-season soil moisture."
+    }
+   ],
+   "cautions": [
+    "Always read and follow the product label carefully, and wear protective clothing and wash hands and tools well after handling any spray or chemical.",
+    "Do not over-apply wood ash or lime, and avoid heavy, frequent broad sprays that kill helpful insects and raise your costs.",
+    "Check how your maize is getting water in December, as dry-season planting in Ejura can fail or lose yield quickly if drought worsens."
+   ],
+   "uncertainty": "I cannot be 100% sure from symptoms alone that the caterpillar is fall armyworm rather than a local stem borer without seeing the caterpillar's head and tail markings, nor can I confirm exact current chemical dosages, product approvals, or mixing rates for your farm without checking with local agriculture staff.",
+   "local_help": "Contact your district Ministry of Food and Agriculture (MoFA) agricultural extension officer in Ejura-Sekyeredumase Municipality (or visit the local Department of Agriculture office) so they can inspect the caterpillars in your field, confirm the pest, and advise on safe, approved control options for your plot."
+  }
+ },
+ "T4": {
+  "country": "Ghana",
+  "feature": "🐛 Pest & disease help",
+  "title": "Black pod disease in cocoa, Sefwi Wiawso (Western North)",
+  "answer": {
+   "summary": "Brown-black rotting cocoa pods during wet weather in Sefwi Wiawso are very likely black pod disease caused by Phytophthora species (commonly Phytophthora megakarya or Phytophthora palmivora), which spreads fast in damp, crowded conditions while pods are filling. Stopping it starts with low-cost farm clean-up and better air flow before turning to approved sprays.",
+   "recommendations": [
+    {
+     "title": "Remove rotting pods now",
+     "action": "Cut off every brown, black, or rotting pod (including dry black 'mummy' pods) and bury them deep or burn them away from the cocoa trees this week.",
+     "why": "Sick pods keep producing spores that rain splashes onto healthy pods."
+    },
+    {
+     "title": "Open up air flow and sunlight",
+     "action": "Clear weeds around the tree bases and prune low, touching, or overly dense branches and excess shade so the farm dries faster between showers.",
+     "why": "Less dampness and shade slow down the rot fungus and make it harder for spores to infect pods."
+    },
+    {
+     "title": "Clear water pools on the farm",
+     "action": "Dig or clear small drainage channels where rainwater stands in low spots or footpaths.",
+     "why": "Standing water keeps the soil and air wet, helping the disease move up from the ground onto lower pods."
+    },
+    {
+     "title": "Pick ripe pods often and handle husks safely",
+     "action": "Harvest ripe pods promptly and pile or bury empty pod shells away from healthy trees instead of leaving them around trunks.",
+     "why": "Leaving ripe or broken pods around increases rot sources and spreads germs on tools and hands."
+    },
+    {
+     "title": "Use approved fungicide only if needed",
+     "action": "If rot stays heavy despite clean-up, ask your local extension officer about a Ghana-approved copper or metalaxyl fungicide and spray only as directed on the label.",
+     "why": "Sprays add cost and can be wasted or harmful if applied late in the season or at the wrong strength."
+    }
+   ],
+   "cautions": [
+    "Do not leave rotting pods piled next to cocoa trees or streams.",
+    "Wear protective gear when mixing or spraying any chemical, and always follow the product label instructions.",
+    "Do not guess chemical mixing rates or spray schedules without checking the label and local guidance."
+   ],
+   "uncertainty": "I cannot confirm from symptoms alone whether Phytophthora megakarya or Phytophthora palmivora is causing the rot, nor can I confirm exact current chemical product availability, spray timing for December weather in Sefwi Wiawso, or exact label dosages.",
+   "local_help": "Contact your district Ministry of Food and Agriculture (MoFA) extension officer (and local COCOBOD extension staff if available) in Sefwi Wiawso so they can inspect the pods in person, confirm the exact problem, and advise on safe, approved control options."
+  }
+ },
+ "T5": {
+  "country": "Canada",
+  "feature": "🌦️ Weather-based actions",
+  "title": "Frost on emerged canola, Saskatoon (Saskatchewan)",
+  "answer": {
+   "summary": "A -3°C frost tonight may singe the leaves of newly emerged canola, but seedlings often survive if they have been through cool spring days. Do not rush to spray or reseed; spend this week scouting, protecting survivors from flea beetles, and checking the plant centers for green regrowth.",
+   "recommendations": [
+    {
+     "title": "Hold off on spraying and wait 4 to 5 days to check plants",
+     "action": "Tonight and tomorrow, leave the sprayer parked. On Day 4 or 5 after the frost, walk across different parts of your 200+ ha fields (especially low spots, sandy patches, and areas with heavy crop residue) and look at the very center of the seedling (the growing point) for fresh green colour.",
+     "why": "Official guidance from the Canola Council of Canada advises waiting 4 to 5 days because outer leaves can look black and shriveled while the plant's center is still alive and able to grow back."
+    },
+    {
+     "title": "Count surviving plants per square foot before thinking about reseeding",
+     "action": "On Day 5 to 7, use a simple 1-foot square frame or hula hoop at several spots across each field to count healthy, green plants per square foot (or per square meter).",
+     "why": "While 5 to 8 plants per square foot (50 to 80 per square meter) is ideal, an evenly spaced stand of just 2 to 4 healthy plants per square foot often makes more money than paying to reseed in May."
+    },
+    {
+     "title": "Scout closely for flea beetles",
+     "action": "Check the surviving seedlings every day or two this week, especially on warm, sunny afternoons, for tiny shiny black jumping beetles (flea beetles) chewing holes in the leaves.",
+     "why": "Frost-stressed seedlings recover slowly and are easily killed if flea beetles eat the remaining leaf tissue; the official action threshold to consider control is 25% leaf area eaten."
+    },
+    {
+     "title": "Use a chemical spray only if flea beetles cross the threshold",
+     "action": "If flea beetles are eating more than 25% of the leaf surface on your stressed seedlings, apply a registered foliar insecticide (common options in Saskatchewan contain active ingredients like deltamethrin or lambda-cyhalothrin), and always read the product label and confirm local approval before spraying.",
+     "why": "When seedlings are weakened by both frost and heavy insect feeding, timely chemical control saves the stand on a large field without paying the much higher cost of reseeding."
+    },
+    {
+     "title": "Delay all weed sprays until plants recover",
+     "action": "Wait until you have had at least 1 to 2 nights above 5°C and warm, sunny daytime weather with clear new green growth before applying any weed killer (herbicide).",
+     "why": "Canola needs active new leaf growth to handle weed sprays safely, and spraying frost-shocked weeds works poorly anyway."
+    }
+   ],
+   "cautions": [
+    "If you have crop insurance (Saskatchewan Crop Insurance Corporation), never reseed a field before calling them to inspect it, or you may lose your coverage.",
+    "Frost damage is rarely even across a 200+ ha field; low-lying pockets and fields with heavy straw cover get hit harder than bare, heavier soils.",
+    "If you must spray later, follow the product label closely for buffer zones and waiting times."
+   ],
+   "uncertainty": "I cannot confirm how long the temperature will stay at -3°C tonight, whether your seedlings had cool days beforehand to harden off, or what your exact soil moisture and flea beetle numbers are. Because of this, I have not given exact spray doses—always check the product label.",
+   "local_help": "Contact the Saskatchewan Ministry of Agriculture's Agriculture Knowledge Centre (toll-free at 1-866-457-2377) for local advice on assessing spring frost damage, flea beetle thresholds, and approved spray options near Saskatoon."
+  }
+ },
+ "T6": {
+  "country": "Canada",
+  "feature": "🌾 Crop recommendation",
+  "title": "Soybean planting plan, Guelph (Ontario)",
+  "answer": {
+   "summary": "In Guelph, Ontario, the best time to plant soybeans for top yields is usually late April through the first half of May, but only when the soil is dry enough to crumble in your hand and no cold rain is forecast for the next 48 hours. For a 20 to 200 ha farm on a tight budget, wait for good field conditions rather than planting strictly by the calendar, because cold, wet seedbeds reduce germination and waste seed money.",
+   "recommendations": [
+    {
+     "title": "Check soil readiness and the 48-hour forecast first",
+     "action": "Walk your best-drained fields this week with a shovel and a cheap soil thermometer: only plan to plant when the soil at planting depth crumbles easily without smearing and stays near 10°C with no heavy cold rain forecast for 48 hours after seeding.",
+     "why": "Cold water absorbed by soybean seed during the first 48 hours causes chilling injury, which leads to poor, uneven stands and costly replanting."
+    },
+    {
+     "title": "Use a low-cost rhizobia inoculant instead of extra nitrogen fertilizer",
+     "action": "Order a peat-based or liquid Bradyrhizobium japonicum inoculant compatible with your seed, especially for fields that have not grown soybeans in the last few years, and coat the seed right before planting.",
+     "why": "Soybeans make their own nitrogen from the air when the right beneficial bacteria live on their roots, saving you money on commercial nitrogen fertilizer."
+    },
+    {
+     "title": "Pick the right maturity group and rotate your crops",
+     "action": "Check your field map and seed tags to make sure you are planting an adapted maturity group (around 1.0 to 1.7 MG for the Guelph/Elora area, depending on whether you follow with winter wheat) on fields that grew corn or winter wheat last year.",
+     "why": "Rotating soybeans with corn or winter wheat naturally boosts yields and breaks disease cycles without spending extra money on inputs."
+    },
+    {
+     "title": "Plant your well-drained fields first and manage residue",
+     "action": "If you have 20 to 200 ha to cover, line up your driest, lightest-textured fields for late April or early May planting and make sure heavy corn stalks or wheat straw are spread evenly before you run the planter.",
+     "why": "Heavy clay soils and thick crop residue stay cold and wet longer in spring, which slows sprouting and increases seedling disease and slug damage."
+    },
+    {
+     "title": "Consider a fungicide seed treatment only if planting very early in cold soil",
+     "action": "If you decide to plant early in late April into cool soils where emergence may take longer, ask your seed dealer about a standard fungicide seed treatment (common active ingredients include metalaxyl or fludioxonil) and always read the product label for approved local rates and safe handling.",
+     "why": "Early-planted soybeans sit in cool, damp soil longer, so official Ontario field crop guidance recommends a fungicide seed treatment to protect sprouting seeds from rotting."
+    }
+   ],
+   "cautions": [
+    "Do not plant soybeans just because a neighbour starts early—cold spring frosts can still occur in mid-to-late May in the Guelph area and damage emerged seedlings.",
+    "Avoid working or planting heavy clay fields while they are wet, as this packs the soil and creates a hard crust that traps emerging soybeans.",
+    "Check your Agricorp production insurance planting deadline if wet weather pushes your planting into late May or June."
+   ],
+   "uncertainty": "I cannot confirm your exact field drainage, soil type, last year's crop, or current weed and pest pressure without inspecting the fields. Exact product doses for seed treatments or herbicides, as well as the specific maturity group that best fits your harvest schedule, depend on the exact seed variety and local label rules.",
+   "local_help": "Contact your local OMAFA (Ontario Ministry of Agriculture, Food and Agribusiness) crop specialists through the Agricultural Information Contact Centre at 1-877-424-1300 for up-to-date Agronomy Guide for Field Crops (Publication 811) advice, local variety trial data, and pest or herbicide approvals."
+  }
+ }
+}
