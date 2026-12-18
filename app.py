@@ -100,6 +100,64 @@ div[data-testid="stTabs"] button p { font-size: 1rem; font-weight: 600; }
   .hero p { font-size: .98rem; } .rec { padding: 14px; gap: 12px; } .rec .num { width: 34px; height: 34px; font-size: 1.05rem; }
   [data-testid="stForm"] { padding: 16px 14px; }
 }
+
+/* ---------- Motion and interactivity ---------- */
+.stApp { background: linear-gradient(120deg, #FBF8F1, #F1F6EC, #FDF3E1, #EEF5F1); background-size: 300% 300%;
+  animation: skyshift 22s ease-in-out infinite; }
+@keyframes skyshift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+.leaves { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+.leaves span { position: absolute; top: -40px; font-size: 22px; opacity: .55; animation: fall linear infinite; }
+.leaves span:nth-child(1) { left: 6%;  animation-duration: 19s; animation-delay: 0s; }
+.leaves span:nth-child(2) { left: 22%; animation-duration: 24s; animation-delay: 6s; font-size: 16px; }
+.leaves span:nth-child(3) { left: 41%; animation-duration: 21s; animation-delay: 11s; }
+.leaves span:nth-child(4) { left: 63%; animation-duration: 26s; animation-delay: 3s; font-size: 18px; }
+.leaves span:nth-child(5) { left: 81%; animation-duration: 20s; animation-delay: 14s; }
+.leaves span:nth-child(6) { left: 93%; animation-duration: 28s; animation-delay: 8s; font-size: 15px; }
+@keyframes fall { 0% { transform: translate(0, -40px) rotate(0deg); } 50% { transform: translate(40px, 50vh) rotate(160deg); }
+  100% { transform: translate(-20px, 105vh) rotate(320deg); } }
+.block-container { position: relative; z-index: 1; }
+
+.hero .sun { transform-box: fill-box; transform-origin: center; animation: glow 4s ease-in-out infinite; }
+.hero .rays { transform-box: fill-box; transform-origin: center; animation: spin 30s linear infinite; }
+@keyframes glow { 0%,100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+@keyframes spin { to { transform: rotate(360deg); } }
+.hero .clouds { animation: drift 26s ease-in-out infinite alternate; }
+@keyframes drift { from { transform: translateX(-60px); } to { transform: translateX(80px); } }
+.hero .sway { transform-box: fill-box; transform-origin: bottom center; animation: sway 3.2s ease-in-out infinite; }
+.hero .sway.slow { animation-duration: 5s; }
+@keyframes sway { 0%,100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+.hero .rows { animation: rowpulse 6s ease-in-out infinite; }
+@keyframes rowpulse { 0%,100% { opacity: .45; } 50% { opacity: .7; } }
+.hero .copy > * { animation: rise .8s cubic-bezier(.2,.8,.2,1) backwards; }
+.hero .copy > *:nth-child(2) { animation-delay: .1s; } .hero .copy > *:nth-child(3) { animation-delay: .2s; }
+.hero .copy > .stat { animation-delay: .3s; }
+.stat { transition: transform .25s, box-shadow .25s; } .stat:hover { transform: translateY(-3px) scale(1.04); box-shadow: 0 10px 22px rgba(31,61,43,.16); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+[data-testid="stForm"] { animation: rise .7s .15s cubic-bezier(.2,.8,.2,1) backwards; transition: box-shadow .3s; }
+[data-testid="stForm"]:focus-within { box-shadow: 0 16px 40px rgba(31,61,43,.14); }
+.step .n { transition: transform .3s; } .step:hover .n { transform: rotate(-12deg) scale(1.12); }
+.stButton > button { transition: transform .2s, box-shadow .2s, background .2s !important; }
+.stButton > button:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(31,61,43,.15); }
+[data-testid="stFormSubmitButton"] > button { position: relative; overflow: hidden; transition: transform .2s !important; }
+[data-testid="stFormSubmitButton"] > button:hover { transform: translateY(-2px); }
+[data-testid="stFormSubmitButton"] > button::after { content: ""; position: absolute; top: 0; left: -60%; width: 40%; height: 100%;
+  background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent); animation: shine 3.5s ease-in-out infinite; }
+@keyframes shine { 0% { left: -60%; } 60%,100% { left: 130%; } }
+
+.answer-head { background: linear-gradient(120deg, #1F3D2B, #2F5A3D, #1F3D2B); background-size: 200% 200%;
+  animation: skyshift 10s ease infinite, rise .6s both; }
+.summary { animation: rise .6s .1s both; }
+.rec { animation: rise .6s backwards; transition: transform .25s, box-shadow .25s, border-color .25s; }
+.rec:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(31,61,43,.12); border-color: #9DBB88; }
+.rec:hover .num { background: var(--forest); color: var(--cream); }
+.rec .num { transition: background .25s, color .25s; }
+.box { animation: rise .6s .2s backwards; transition: transform .25s; } .box:hover { transform: translateY(-3px); }
+.empty .bob { display: inline-block; animation: bob 2.6s ease-in-out infinite; }
+@keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.howrow div { transition: transform .25s, background .25s; } .howrow div:hover { transform: translateY(-3px); background: var(--sage); }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
 </style>
 """,
     unsafe_allow_html=True,
@@ -107,23 +165,23 @@ div[data-testid="stTabs"] button p { font-size: 1rem; font-weight: 600; }
 
 HERO_SVG = """<svg class="bg" viewBox="0 0 1200 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
 <rect width="1200" height="300" fill="#DCEBE4"/>
-<g fill="#F2C14E" transform="translate(1040 70)"><circle r="40"/>
-<g opacity=".5"><rect x="-4" y="-66" width="8" height="16" rx="4"/><rect x="-4" y="50" width="8" height="16" rx="4"/>
-<rect x="50" y="-4" width="16" height="8" rx="4"/><rect x="-66" y="-4" width="16" height="8" rx="4"/></g></g>
-<g fill="#FBF8F1"><ellipse cx="820" cy="60" rx="46" ry="18"/><ellipse cx="850" cy="48" rx="30" ry="20"/>
+<g transform="translate(1040 70)"><g class="sun" fill="#F2C14E"><circle class="core" r="40"/>
+<g class="rays" opacity=".5"><rect x="-4" y="-66" width="8" height="16" rx="4"/><rect x="-4" y="50" width="8" height="16" rx="4"/>
+<rect x="50" y="-4" width="16" height="8" rx="4"/><rect x="-66" y="-4" width="16" height="8" rx="4"/></g></g></g>
+<g class="clouds" fill="#FBF8F1"><ellipse cx="820" cy="60" rx="46" ry="18"/><ellipse cx="850" cy="48" rx="30" ry="20"/>
 <ellipse cx="1150" cy="150" rx="40" ry="15"/></g>
 <path d="M0 190 Q300 140 620 175 T1200 160 V300 H0Z" fill="#C9DBB8"/>
 <path d="M0 220 Q420 170 760 200 T1200 190 V300 H0Z" fill="#9DBB88"/>
 <g transform="translate(930 205)"><path d="M-34 0 V-38 L0 -64 L34 -38 V0Z" fill="#D9825B"/><rect x="-11" y="-26" width="22" height="26" fill="#FBF8F1"/></g>
-<g transform="translate(1020 208)"><rect x="-3" y="-20" width="6" height="20" fill="#7A5A3C"/><circle cy="-34" r="20" fill="#6F9460"/></g>
-<g transform="translate(860 210)"><rect x="-3" y="-16" width="6" height="16" fill="#7A5A3C"/><circle cy="-28" r="16" fill="#6F9460"/></g>
+<g transform="translate(1020 208)"><g class="sway slow"><rect x="-3" y="-20" width="6" height="20" fill="#7A5A3C"/><circle cy="-34" r="20" fill="#6F9460"/></g></g>
+<g transform="translate(860 210)"><g class="sway slow"><rect x="-3" y="-16" width="6" height="16" fill="#7A5A3C"/><circle cy="-28" r="16" fill="#6F9460"/></g></g>
 <path d="M0 250 Q600 200 1200 250 V300 H0Z" fill="#6F9460"/>
-<g stroke="#4C6B42" stroke-width="5" opacity=".55" fill="none">
+<g class="rows" stroke="#4C6B42" stroke-width="5" opacity=".55" fill="none">
 <path d="M620 300 Q760 250 900 236"/><path d="M720 300 Q840 254 960 238"/><path d="M820 300 Q920 258 1020 240"/>
 <path d="M920 300 Q1000 262 1080 244"/><path d="M1020 300 Q1080 266 1140 248"/></g>
-<g transform="translate(1110 292)"><path d="M0 0 V-58" stroke="#4C6B42" stroke-width="4"/>
+<g transform="translate(1110 292)"><g class="sway"><path d="M0 0 V-58" stroke="#4C6B42" stroke-width="4"/>
 <path d="M0 -22 q-22 -6 -28 -22 q20 0 28 14 M0 -38 q20 -6 26 -22 q-20 2 -26 14" fill="#6F9460"/>
-<circle cx="-13" cy="-14" r="9" fill="#D9825B"/><circle cx="12" cy="-30" r="8" fill="#E0694A"/></g>
+<circle cx="-13" cy="-14" r="9" fill="#D9825B"/><circle cx="12" cy="-30" r="8" fill="#E0694A"/></g></g>
 </svg>"""
 
 # ---------------------------------------------------------------------------
@@ -358,7 +416,7 @@ def render_answer(d, ans, demo=False):
     st.markdown("#### ✅ What to do this week")
     for i, rec in enumerate(ans.get("recommendations", []), 1):
         st.markdown(
-            f'<div class="rec"><div class="num">{i}</div><div><h4>{esc(rec.get("title", ""))}</h4>'
+            f'<div class="rec" style="animation-delay:{0.15 + i * 0.12:.2f}s"><div class="num">{i}</div><div><h4>{esc(rec.get("title", ""))}</h4>'
             f'<div class="act">{esc(rec.get("action", ""))}</div>'
             f'<div class="why">💡 <b>Why:</b> {esc(rec.get("why", ""))}</div></div></div>',
             unsafe_allow_html=True,
@@ -422,8 +480,10 @@ with st.sidebar:
     monitor = st.container()  # filled at the end of the run, so counts include this question
 
 # ---------------------------------------------------------------------------
-# Hero
+# Hero (with a drifting-leaves background layer)
 # ---------------------------------------------------------------------------
+st.markdown('<div class="leaves" aria-hidden="true"><span>🍃</span><span>🌿</span><span>🍂</span>'
+            '<span>🍃</span><span>🌾</span><span>🍃</span></div>', unsafe_allow_html=True)
 st.markdown(
     f"""<div class="hero">{HERO_SVG}<div class="copy">
     <span class="eyebrow">AgroNova · Powered by Google Gemini</span>
@@ -519,7 +579,7 @@ with tab_ask:
     st.markdown("<br>", unsafe_allow_html=True)
     if not last:
         st.markdown(
-            """<div class="empty"><div style="font-size:2.4rem">🌾</div>
+            """<div class="empty"><div style="font-size:2.4rem"><span class="bob">🌾</span></div>
             <div class="serif" style="font-size:1.3rem;color:#1F3D2B">Your advice will appear here</div>
             <div>Fill in the three steps above, or tap one of the example questions.</div>
             <div class="howrow"><div>1 · Tell us about your farm</div><div>2 · Gemini drafts local advice</div>
