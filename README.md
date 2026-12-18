@@ -20,7 +20,11 @@ Built for **FA-2: Web App Building, API Integration, Deployment**, as the follow
 | 🗣️ 11 answer languages | English, Hindi, Marathi, Tamil, Telugu, Gujarati, French, Twi, Spanish, Swahili, Italian |
 | ✅ Feedback checklist | Farmers rate every answer on 5 quality checks plus a 1 to 5 score |
 | 📊 Usage monitoring | Questions, response time, feedback, charts by country and feature, CSV export |
-| 🔍 Transparency | "See the prompt sent to Gemini" on every answer |
+| 🧭 Guided 3-step form | Farm → crop → need, with tap-to-pick tools and preferences, plus one-tap example questions |
+| ⏳ Live progress | Shows each step while Gemini works (context, asking Gemini, formatting) |
+| 👍 Quick rating | Thumbs up/down under every answer, plus the detailed checklist |
+| 📱 Mobile-friendly | Layout stacks into one column on phones |
+| 🔍 Transparency | "See the exact prompt sent to Gemini" on every answer |
 | ⬇️ Download | Save the advice as a text file |
 
 ## How it works
@@ -35,13 +39,17 @@ Built for **FA-2: Web App Building, API Integration, Deployment**, as the follow
 
 ## Screenshots
 
-| Home and inputs | Formatted answer |
+| Home: 3-step form and example questions | Formatted answer with a "why" for every step |
 |---|---|
-| ![Home](docs/screenshots/01_home_desktop.png) | ![Answer](docs/screenshots/03_formatted_answer.png) |
+| ![Home](docs/screenshots/01_home_desktop.png) | ![Answer](docs/screenshots/02_formatted_answer.png) |
 
-| Feedback and monitoring | Mobile (iPhone-size screen) |
+| Cautions, uncertainty and local expert | Feedback and usage monitoring |
 |---|---|
-| ![Monitoring](docs/screenshots/04_monitoring.png) | ![Mobile](docs/screenshots/05_mobile_answer.png) |
+| ![Details](docs/screenshots/03_answer_details.png) | ![Monitoring](docs/screenshots/04_feedback_usage.png) |
+
+| Mobile: home | Mobile: answer |
+|---|---|
+| ![Mobile home](docs/screenshots/05_mobile_home.png) | ![Mobile answer](docs/screenshots/06_mobile_answer.png) |
 
 *These screenshots were taken in demo mode, which shows saved real Gemini answers when no API key is set.*
 
@@ -73,8 +81,8 @@ Full details: [docs/VALIDATION.md](docs/VALIDATION.md) · Formatted outputs: [do
 
 | Device / browser | Screen | Result |
 |---|---|---|
-| Desktop, Chromium (headless test) | 1400 × 900 | ✅ Inputs, answer cards, feedback, charts |
-| Mobile, iPhone-size Chromium | 390 × 844 | ✅ Form stacks in one column, cards readable |
+| Desktop, Chromium (headless test) | 1400 × 1250 | ✅ Inputs, answer cards, feedback, charts |
+| Mobile, iPhone-size Chromium | 390 × 844 | ✅ Hero, form and answer cards stack in one column |
 | *Your laptop, Chrome or Edge* | | *☐ fill in after deployment* |
 | *Your phone, Safari or Chrome* | | *☐ fill in after deployment* |
 | *Second phone or tablet* | | *☐ fill in after deployment* |
