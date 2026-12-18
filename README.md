@@ -75,7 +75,7 @@ We compared each answer with official sources (ICAR/KVK, ICAR-CICR, Ghana MoFA, 
 - crop and province-aware local contacts,
 - JSON mode plus a repair fallback for broken replies.
 
-Full details: [docs/VALIDATION.md](docs/VALIDATION.md) · Formatted outputs: [docs/FORMATTED_OUTPUTS.md](docs/FORMATTED_OUTPUTS.md) · Checklist: [docs/FEEDBACK_CHECKLIST.md](docs/FEEDBACK_CHECKLIST.md)
+Full details: [docs/VALIDATION.md](docs/VALIDATION.md) · Formatted outputs (5 FA-1 prompts plus 6 validation prompts): [docs/FORMATTED_OUTPUTS.md](docs/FORMATTED_OUTPUTS.md) · Checklist: [docs/FEEDBACK_CHECKLIST.md](docs/FEEDBACK_CHECKLIST.md)
 
 ## Cross-device testing
 
@@ -113,7 +113,7 @@ samples.json                 Real Gemini answers from validation (used in demo m
 .streamlit/config.toml       Theme
 .streamlit/secrets.toml.example   Template for the API key (real key never committed)
 docs/VALIDATION.md           Validation tests, source checks, optimizations
-docs/FORMATTED_OUTPUTS.md    6 formatted Gemini outputs with reasons
+docs/FORMATTED_OUTPUTS.md    11 formatted Gemini outputs with reasons (5 from FA-1, 6 from validation)
 docs/FEEDBACK_CHECKLIST.md   The 5-point checklist
 docs/screenshots/            App screenshots
 ```
