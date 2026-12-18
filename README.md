@@ -121,5 +121,7 @@ docs/screenshots/            App screenshots
 ## Safety
 
 The assistant gives general guidance. Farmers should always read pesticide labels, follow local rules, and confirm with their extension officer (KVK, MoFA, COCOBOD, provincial ministry) before spending money.
+
+
 streamlit link **https://share.streamlit.io/?utm_source=streamlit&utm_medium=referral&utm_campaign=main&utm_content=-ss-streamlit-io-topright**
 
